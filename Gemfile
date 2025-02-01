@@ -4,8 +4,6 @@ source "https://rubygems.org"
 gem "rails", "~> 7.2.2", ">= 7.2.2.1"
 # The original asset pipeline for Rails [https://github.com/rails/sprockets-rails]
 gem "sprockets-rails"
-# Use postgresql as the database for Active Record
-gem "pg", "~> 1.1"
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", ">= 5.0"
 
@@ -23,4 +21,13 @@ group :development, :test do
   gem "rubocop-rails-omakase", require: false
 end
 
+platforms :ruby do
+  # Use postgresql as the database for Active Record
+  gem "pg", "~> 1.1"
+end
 
+platforms :jruby do
+  # gem 'activerecord-jdbc-adapter', path: '../../vendor_gems/activerecord-jdbc-adapter'
+  gem "activerecord-jdbc-alt-adapter", "~> 72.0.0.alpha1"
+  gem "jdbc-pgsql"
+end

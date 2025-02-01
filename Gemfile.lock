@@ -54,6 +54,8 @@ GEM
       activemodel (= 7.2.2.1)
       activesupport (= 7.2.2.1)
       timeout (>= 0.4.0)
+    activerecord-jdbc-alt-adapter (72.0.0.alpha1-java)
+      activerecord (~> 7.2.2)
     activestorage (7.2.2.1)
       actionpack (= 7.2.2.1)
       activejob (= 7.2.2.1)
@@ -76,6 +78,7 @@ GEM
     base64 (0.2.0)
     benchmark (0.4.0)
     bigdecimal (3.1.9)
+    bigdecimal (3.1.9-java)
     brakeman (7.0.0)
       racc
     builder (3.3.0)
@@ -83,6 +86,7 @@ GEM
     connection_pool (2.5.0)
     crass (1.0.6)
     date (3.4.1)
+    date (3.4.1-java)
     debug (1.10.0)
       irb (~> 1.10)
       reline (>= 0.3.8)
@@ -93,11 +97,15 @@ GEM
     i18n (1.14.7)
       concurrent-ruby (~> 1.0)
     io-console (0.8.0)
+    io-console (0.8.0-java)
     irb (1.15.1)
       pp (>= 0.6.0)
       rdoc (>= 4.0.0)
       reline (>= 0.4.2)
+    jar-dependencies (0.4.1)
+    jdbc-pgsql (42.7.4-java)
     json (2.9.1)
+    json (2.9.1-java)
     language_server-protocol (3.17.0.4)
     logger (1.6.5)
     loofah (2.24.0)
@@ -121,21 +129,10 @@ GEM
     net-smtp (0.5.0)
       net-protocol
     nio4r (2.7.4)
-    nokogiri (1.18.2-aarch64-linux-gnu)
-      racc (~> 1.4)
-    nokogiri (1.18.2-aarch64-linux-musl)
-      racc (~> 1.4)
-    nokogiri (1.18.2-arm-linux-gnu)
-      racc (~> 1.4)
-    nokogiri (1.18.2-arm-linux-musl)
-      racc (~> 1.4)
-    nokogiri (1.18.2-arm64-darwin)
-      racc (~> 1.4)
-    nokogiri (1.18.2-x86_64-darwin)
+    nio4r (2.7.4-java)
+    nokogiri (1.18.2-java)
       racc (~> 1.4)
     nokogiri (1.18.2-x86_64-linux-gnu)
-      racc (~> 1.4)
-    nokogiri (1.18.2-x86_64-linux-musl)
       racc (~> 1.4)
     parallel (1.26.3)
     parser (3.3.7.0)
@@ -148,9 +145,15 @@ GEM
     psych (5.2.3)
       date
       stringio
+    psych (5.2.3-java)
+      date
+      jar-dependencies (>= 0.1.7)
     puma (6.6.0)
       nio4r (~> 2.0)
+    puma (6.6.0-java)
+      nio4r (~> 2.0)
     racc (1.8.1)
+    racc (1.8.1-java)
     rack (3.1.9)
     rack-session (2.1.0)
       base64 (>= 0.1.0)
@@ -237,6 +240,8 @@ GEM
     timeout (0.4.3)
     tzinfo (2.0.6)
       concurrent-ruby (~> 1.0)
+    tzinfo-data (1.2025.1)
+      tzinfo (>= 1.0.0)
     unicode-display_width (3.1.4)
       unicode-emoji (~> 4.0, >= 4.0.4)
     unicode-emoji (4.0.4)
@@ -244,23 +249,21 @@ GEM
     websocket-driver (0.7.7)
       base64
       websocket-extensions (>= 0.1.0)
+    websocket-driver (0.7.7-java)
+      base64
+      websocket-extensions (>= 0.1.0)
     websocket-extensions (0.1.5)
     zeitwerk (2.6.18)
 
 PLATFORMS
-  aarch64-linux-gnu
-  aarch64-linux-musl
-  arm-linux-gnu
-  arm-linux-musl
-  arm64-darwin
-  x86_64-darwin
+  universal-java-21
   x86_64-linux
-  x86_64-linux-gnu
-  x86_64-linux-musl
 
 DEPENDENCIES
+  activerecord-jdbc-alt-adapter (~> 72.0.0.alpha1)
   brakeman
   debug
+  jdbc-pgsql
   pg (~> 1.1)
   puma (>= 5.0)
   rails (~> 7.2.2, >= 7.2.2.1)
