@@ -42,5 +42,9 @@ module Wallaby
     # === Custom configuration ================================================
     config.time_zone = "Melbourne"
     config.active_record.default_timezone = :utc
+
+    config.exceptions_app = lambda do |env|
+      ErrorsController.action(:internal_server_error).call(env)
+    end
   end
 end
