@@ -26,5 +26,5 @@ production:
   <<: *default
   host: localhost
   database: wallaby_production
-  username: wallaby
-  password: <%= ENV["WALLABY_DATABASE_PASSWORD"] %>
+  username: prod
+  password: password
