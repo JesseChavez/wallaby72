@@ -1,0 +1,11 @@
+<% content_for :title, "New public holiday" %>
+
+<h1>New public holiday</h1>
+
+<%= render "form", public_holiday: @public_holiday %>
+
+<br>
+
+<div>
+  <%= link_to "Back to public holidays", public_holidays_path %>
+</div>

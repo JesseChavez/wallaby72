@@ -1,0 +1,127 @@
+<%= form_with(model: account) do |form| %>
+  <% if account.errors.any? %>
+    <div style="color: red">
+      <h2><%= pluralize(account.errors.count, "error") %> prohibited this account from being saved:</h2>
+
+      <ul>
+        <% account.errors.each do |error| %>
+          <li><%= error.full_message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div>
+    <%= form.label :email, style: "display: block" %>
+    <%= form.text_field :email %>
+  </div>
+
+  <div>
+    <%= form.label :given_name, style: "display: block" %>
+    <%= form.text_field :given_name %>
+  </div>
+
+  <div>
+    <%= form.label :family_name, style: "display: block" %>
+    <%= form.text_field :family_name %>
+  </div>
+
+  <div>
+    <%= form.label :nickname, style: "display: block" %>
+    <%= form.text_field :nickname %>
+  </div>
+
+  <div>
+    <%= form.label :unverified_email, style: "display: block" %>
+    <%= form.check_box :unverified_email %>
+  </div>
+
+  <div>
+    <%= form.label :status, style: "display: block" %>
+    <%= form.check_box :status %>
+  </div>
+
+  <div>
+    <%= form.label :encrypted_password, style: "display: block" %>
+    <%= form.text_field :encrypted_password %>
+  </div>
+
+  <div>
+    <%= form.label :password_expires_at, style: "display: block" %>
+    <%= form.datetime_field :password_expires_at %>
+  </div>
+
+  <div>
+    <%= form.label :daily_alerts, style: "display: block" %>
+    <%= form.check_box :daily_alerts %>
+  </div>
+
+  <div>
+    <%= form.label :daily_alerts_at, style: "display: block" %>
+    <%= form.time_field :daily_alerts_at %>
+  </div>
+
+  <div>
+    <%= form.label :login_attempts, style: "display: block" %>
+    <%= form.number_field :login_attempts %>
+  </div>
+
+  <div>
+    <%= form.label :max_login_attempts, style: "display: block" %>
+    <%= form.number_field :max_login_attempts %>
+  </div>
+
+  <div>
+    <%= form.label :start_online_at, style: "display: block" %>
+    <%= form.time_field :start_online_at %>
+  </div>
+
+  <div>
+    <%= form.label :finish_online_at, style: "display: block" %>
+    <%= form.time_field :finish_online_at %>
+  </div>
+
+  <div>
+    <%= form.label :auto_online, style: "display: block" %>
+    <%= form.check_box :auto_online %>
+  </div>
+
+  <div>
+    <%= form.label :birthday, style: "display: block" %>
+    <%= form.date_field :birthday %>
+  </div>
+
+  <div>
+    <%= form.label :photo, style: "display: block" %>
+    <%= form.text_field :photo %>
+  </div>
+
+  <div>
+    <%= form.label :cashback, style: "display: block" %>
+    <%= form.text_field :cashback %>
+  </div>
+
+  <div>
+    <%= form.label :credit, style: "display: block" %>
+    <%= form.text_field :credit %>
+  </div>
+
+  <div>
+    <%= form.label :starts, style: "display: block" %>
+    <%= form.text_field :starts %>
+  </div>
+
+  <div>
+    <%= form.label :max_starts, style: "display: block" %>
+    <%= form.text_field :max_starts %>
+  </div>
+
+  <div>
+    <%= form.label :notes, style: "display: block" %>
+    <%= form.text_area :notes %>
+  </div>
+
+  <div>
+    <%= form.submit %>
+  </div>
+<% end %>

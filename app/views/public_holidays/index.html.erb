@@ -1,0 +1,16 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Public holidays" %>
+
+<h1>Public holidays</h1>
+
+<div id="public_holidays">
+  <% @public_holidays.each do |public_holiday| %>
+    <%= render public_holiday %>
+    <p>
+      <%= link_to "Show this public holiday", public_holiday %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New public holiday", new_public_holiday_path %>
