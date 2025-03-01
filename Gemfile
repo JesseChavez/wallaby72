@@ -28,6 +28,6 @@ end
 
 platforms :jruby do
   # gem 'activerecord-jdbc-adapter', path: '../../vendor_gems/activerecord-jdbc-adapter'
-  gem "activerecord-jdbc-alt-adapter", "~> 72.0.0.alpha1"
+  gem "activerecord-jdbc-alt-adapter", "~> 72.0.0.rc1"
   gem "jdbc-pgsql"
 end
