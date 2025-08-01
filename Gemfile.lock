@@ -148,9 +148,9 @@ GEM
     psych (5.2.3-java)
       date
       jar-dependencies (>= 0.1.7)
-    puma (6.6.0)
+    puma (6.6.1)
       nio4r (~> 2.0)
-    puma (6.6.0-java)
+    puma (6.6.1-java)
       nio4r (~> 2.0)
     racc (1.8.1)
     racc (1.8.1-java)
