@@ -23,7 +23,7 @@ end
 
 platforms :ruby do
   # Use postgresql as the database for Active Record
-  gem "pg", "~> 1.1"
+  gem "pg", "~> 1.6"
 end
 
 platforms :jruby do
